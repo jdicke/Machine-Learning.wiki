@@ -1,2 +1,1 @@
-Starting out with learning from googles course on Machine Learning...
-https://developers.google.com/machine-learning/crash-course/prereqs-and-prework
+Starting out with learning from [googles course](https://developers.google.com/machine-learning/crash-course/prereqs-and-prework) on Machine Learning.
